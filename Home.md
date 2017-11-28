@@ -1,6 +1,6 @@
 # When one of these has been completed, bold it:
 
-The splash screen and the initial screen have four asteroids.
+**The splash screen and the initial screen have four asteroids.**
 
 There is a on-screen display showing lives remaining, level, and score.  The ship gets three lives initially.
 
