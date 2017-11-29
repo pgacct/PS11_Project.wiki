@@ -16,7 +16,7 @@ When you accelerate the ship, a small flame is animated.
 
 **Transient "dust" appears briefly when an asteroid splits or disappears.** _Completed 11/28_
 
-Transient "debris" appears briefly when the ship is hit.
+**Transient "debris" appears briefly when the ship is hit.** _Completed 11/28_
 
 The game score goes up by 20 points when a large asteroid splits, by 50 points when a medium asteroid splits, and by 100 points when a small asteroid disappears.
 
