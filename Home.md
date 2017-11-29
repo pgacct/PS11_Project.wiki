@@ -14,7 +14,7 @@ When you accelerate the ship, a small flame is animated.
 
 **When a large asteroid collides with a bullet or a ship, the asteroid splits into two medium asteroids.  When a medium asteroid collides, it splits into two small asteroids.  When a small asteroid collides, it disappears.** _Completed 11/26_
 
-Transient "dust" appears briefly when an asteroid splits or disappears.
+**Transient "dust" appears briefly when an asteroid splits or disappears.**
 
 Transient "debris" appears briefly when the ship is hit.
 
