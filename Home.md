@@ -2,7 +2,7 @@
 
 **The splash screen and the initial screen have four asteroids.**_Completed 11/26_
 
-**There is a on-screen display showing lives remaining, level, and score.  The ship gets three lives initially.**_Completed 11/29_JN
+**There is a on-screen display showing lives remaining, level, and score.  The ship gets three lives initially.**_Completed 11/29_
 
 **The ship does not move autonomously.  Instead, you can accelerate it in the direction it is pointing with the up-arrow or W key.  There is a maximum speed to which a ship can accelerate.** _Completed 11/26_
 
@@ -18,7 +18,7 @@ When you accelerate the ship, a small flame is animated.
 
 **Transient "debris" appears briefly when the ship is hit.** _Completed 11/28_
 
-**The game score goes up by 20 points when a large asteroid splits, by 50 points when a medium asteroid splits, and by 100 points when a small asteroid disappears.**_Completed 11/29_JN
+**The game score goes up by 20 points when a large asteroid splits, by 50 points when a medium asteroid splits, and by 100 points when a small asteroid disappears.**_Completed 11/29_
 
 **At the beginning of the game, four large asteroids are placed in the vicinity of the four corners of the screen.  The exact position is randomly chosen, as is the rotation and direction of the asteroid.  There are three speed limits for asteroids: slow, medium, and fast.  A large-sized asteroid always has the slow speed.  A medium-sized asteroid has a randomly chosen speed that lies between slow and medium.  A small-size asteroid has a randomly chosen speed that lies between slow and fast.** _Completed 11/28_
 
