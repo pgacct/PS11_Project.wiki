@@ -1,8 +1,8 @@
 # When one of these has been completed, bold it:
 
-**The splash screen and the initial screen have four asteroids.**_Completed 11/29_JN
+**The splash screen and the initial screen have four asteroids.**_Completed 11/26_
 
-**There is a on-screen display showing lives remaining, level, and score.  The ship gets three lives initially.
+**There is a on-screen display showing lives remaining, level, and score.  The ship gets three lives initially.**_Completed 11/29_JN
 
 **The ship does not move autonomously.  Instead, you can accelerate it in the direction it is pointing with the up-arrow or W key.  There is a maximum speed to which a ship can accelerate.** _Completed 11/26_
 
