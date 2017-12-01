@@ -8,7 +8,7 @@
 
 **You can turn left with either the left-arrow or A key.  You can turn right with either the right-arrow or D key.** _Completed 11/26_
 
-When you accelerate the ship, a small flame is animated.
+**When you accelerate the ship, a small flame is animated.** _Completed 11/30_
 
 **You can fire bullets by pressing the down-arrow, S, or space key.  There can be at most eight bullets flying around at any given time.  A bullet disappears when it hits something or when it has reached its maximum range.** _Completed 11/26_
 
