@@ -30,4 +30,4 @@
 
 **At level 3 and above, the medium alien ship stops appearing and the small alien ship appears instead.  The small alien ship zig-zags the same as the medium alien ship, but moves faster and fires bullets toward the ship.  (Specifically, it fires in a randomly chosen direction that is within five degrees of the direction of the center of the ship.)  Its destruction earns you 1000 points.**  _Completed 12/01_
 
-There are sound effects. _Currently working on this_
+**There are sound effects.** _Completed 12/04_
