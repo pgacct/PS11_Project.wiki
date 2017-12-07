@@ -7,5 +7,5 @@
 Heat seeking missle embeds into and follows ship before exploding	
 
 **Existing heat seeking missiles start following newly spawned ship**  _Completed 12/06_
-
-Cool design of heat seeking missile with flickering flame
+ 
+**Cool design of heat seeking missile with flickering flame** _Completed 12/07_
