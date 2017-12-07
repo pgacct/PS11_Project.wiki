@@ -1,6 +1,6 @@
 # When one of these has been completed, bold it:
 
-**Heat seeking missiles turn smoothly toward target and hits it (no looping) **
+**Heat seeking missiles turn smoothly toward target and hits it (no looping)**  _Completed 12/06_
 
 **Heat seeking missile initial speed, direction, rotation is identical to ship**  _Completed 12/06._	
 
