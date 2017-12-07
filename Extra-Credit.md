@@ -1,6 +1,6 @@
 # When one of these has been completed, bold it:
 
-Heat seeking missiles turn smoothly toward target and hits it (no looping)  _I've made some progress on this, but I don't know that it completely works yet._	
+**Heat seeking missiles turn smoothly toward target and hits it (no looping) **
 
 **Heat seeking missile initial speed, direction, rotation is identical to ship**  _Completed 12/06._	
 
